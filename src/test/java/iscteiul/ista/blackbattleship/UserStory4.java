@@ -29,7 +29,7 @@ public class UserStory4 {
             By.xpath("//*[contains(normalize-space(text()),'Attack your opponent!')]");
 
     private final By firstCell =
-            By.cssSelector("table.table-board td.cell-0-0");
+            By.cssSelector("table[id^='board_ai-'] td.cell-0-0");
 
     public UserStory4(WebDriver driver) {
         this.driver = driver;
