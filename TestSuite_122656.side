@@ -1,0 +1,243 @@
+{
+  "id": "d65a811b-2eea-4beb-9aae-06d4201e29db",
+  "version": "2.0",
+  "name": "BlackBattleship - 122656",
+  "url": "https://papergames.io/en/battleship",
+  "tests": [
+    {
+      "id": "a1eceb04-2c70-471d-86da-43e1406d06e6",
+      "name": "US01 - Aceder ao jogo",
+      "commands": [
+        {
+          "id": "e2c7d51f-338e-4349-a102-c090b35b0195",
+          "comment": "Dado que o utilizador abre o Battleship, deve visualizar a opção Play vs robot.",
+          "command": "open",
+          "target": "/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5517e886-d250-42f9-becf-eeb95b613753",
+          "comment": "",
+          "command": "waitForElementVisible",
+          "target": "xpath=//button[.//span[normalize-space()='Play vs robot']]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "011dc5a8-33d8-4a80-a04d-47ca5a88fd61",
+          "comment": "",
+          "command": "assertElementPresent",
+          "target": "xpath=//button[.//span[normalize-space()='Play vs robot']]",
+          "targets": [],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "2f312a1c-76d9-4ffe-99f0-017c6ef12306",
+      "name": "US02 - Iniciar jogo contra robot",
+      "commands": [
+        {
+          "id": "e2dba29b-2f21-4ca8-9220-34a1b48ca6a8",
+          "comment": "Dado que o utilizador escolhe Play vs robot e introduz um nickname, deve iniciar uma partida.",
+          "command": "open",
+          "target": "/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "9b7934ca-e8b8-42df-b81f-fb8cff96a220",
+          "comment": "",
+          "command": "click",
+          "target": "xpath=//button[.//span[normalize-space()='Play vs robot']]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "8f0440f8-3940-4903-b4fc-fbd02f364f64",
+          "comment": "",
+          "command": "waitForElementVisible",
+          "target": "css=mat-dialog-container input.input-xl",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "21954b69-36c7-4e0d-b508-9e32ad4f63ed",
+          "comment": "",
+          "command": "type",
+          "target": "css=mat-dialog-container input.input-xl",
+          "targets": [],
+          "value": "122656"
+        },
+        {
+          "id": "1304363f-9951-40f1-9585-22d0dee21bf1",
+          "comment": "",
+          "command": "click",
+          "target": "xpath=//mat-dialog-container//button[contains(normalize-space(.), 'Continue')]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "7e8bcc9c-bb4c-4785-b9b9-56e1785b5427",
+          "comment": "",
+          "command": "waitForElementVisible",
+          "target": "css=table[id^='board_ai-']",
+          "targets": [],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "285d7ca8-357e-4041-8f7d-ca5ab4136c3b",
+      "name": "US03 - Visualizar tabuleiro",
+      "commands": [
+        {
+          "id": "c7e67e9c-45a9-4982-8e6b-6330985b9d56",
+          "comment": "Depois de iniciar a partida, o utilizador deve visualizar o tabuleiro de ataque.",
+          "command": "open",
+          "target": "/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "9b7934ca-e8b8-42df-b81f-fb8cff96a220",
+          "comment": "",
+          "command": "click",
+          "target": "xpath=//button[.//span[normalize-space()='Play vs robot']]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "8f0440f8-3940-4903-b4fc-fbd02f364f64",
+          "comment": "",
+          "command": "waitForElementVisible",
+          "target": "css=mat-dialog-container input.input-xl",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "21954b69-36c7-4e0d-b508-9e32ad4f63ed",
+          "comment": "",
+          "command": "type",
+          "target": "css=mat-dialog-container input.input-xl",
+          "targets": [],
+          "value": "122656"
+        },
+        {
+          "id": "1304363f-9951-40f1-9585-22d0dee21bf1",
+          "comment": "",
+          "command": "click",
+          "target": "xpath=//mat-dialog-container//button[contains(normalize-space(.), 'Continue')]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "7e8bcc9c-bb4c-4785-b9b9-56e1785b5427",
+          "comment": "",
+          "command": "waitForElementVisible",
+          "target": "css=table[id^='board_ai-']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "db0ded25-0e7a-4add-bbbf-6b9c4856e93e",
+          "comment": "",
+          "command": "assertElementPresent",
+          "target": "css=table[id^='board_ai-'] td.cell-0-0",
+          "targets": [],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "452789b8-9bb4-4067-9777-56259e901272",
+      "name": "US04 - Efetuar disparo",
+      "commands": [
+        {
+          "id": "09906f88-a5d1-4262-a9c1-9e0d262061ae",
+          "comment": "Depois de iniciar a partida, o utilizador deve conseguir clicar numa célula do tabuleiro adversário.",
+          "command": "open",
+          "target": "/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "9b7934ca-e8b8-42df-b81f-fb8cff96a220",
+          "comment": "",
+          "command": "click",
+          "target": "xpath=//button[.//span[normalize-space()='Play vs robot']]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "8f0440f8-3940-4903-b4fc-fbd02f364f64",
+          "comment": "",
+          "command": "waitForElementVisible",
+          "target": "css=mat-dialog-container input.input-xl",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "21954b69-36c7-4e0d-b508-9e32ad4f63ed",
+          "comment": "",
+          "command": "type",
+          "target": "css=mat-dialog-container input.input-xl",
+          "targets": [],
+          "value": "122656"
+        },
+        {
+          "id": "1304363f-9951-40f1-9585-22d0dee21bf1",
+          "comment": "",
+          "command": "click",
+          "target": "xpath=//mat-dialog-container//button[contains(normalize-space(.), 'Continue')]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "7e8bcc9c-bb4c-4785-b9b9-56e1785b5427",
+          "comment": "",
+          "command": "waitForElementVisible",
+          "target": "css=table[id^='board_ai-']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "977bcc40-9b0f-4791-8313-42ce10e9caeb",
+          "comment": "",
+          "command": "click",
+          "target": "css=table[id^='board_ai-'] td.cell-0-0",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "cad2d89a-722b-4c73-a00b-bfd666e706e2",
+          "comment": "",
+          "command": "assertElementPresent",
+          "target": "css=table[id^='board_ai-'] td.cell-0-0",
+          "targets": [],
+          "value": ""
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "6d41aa8c-8476-4287-b81c-49e6be8146b7",
+      "name": "TestSuite_122656",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 30000,
+      "tests": [
+        "a1eceb04-2c70-471d-86da-43e1406d06e6",
+        "2f312a1c-76d9-4ffe-99f0-017c6ef12306",
+        "285d7ca8-357e-4041-8f7d-ca5ab4136c3b",
+        "452789b8-9bb4-4067-9777-56259e901272"
+      ]
+    }
+  ],
+  "urls": [
+    "https://papergames.io/en/battleship"
+  ],
+  "plugins": []
+}
