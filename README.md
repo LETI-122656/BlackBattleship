@@ -163,3 +163,28 @@ Critérios de aceitação:
 Nota sobre a validação
 
 As histórias representam comportamentos esperados de um jogo de Batalha Naval. A sua correspondência com a aplicação Web utilizada no trabalho deverá ser confirmada durante a exploração e implementação dos testes de aceitação.
+## Execução dos testes de aceitação
+
+O projeto utiliza Java 21, Maven, JUnit 5, Selenium WebDriver e Selenide.
+
+### Selenium WebDriver
+
+Executar os testes: `./mvnw test -Dtest=UserStory1Test,UserStory2Test,UserStory3Test,UserStory4Test`
+
+### Selenide
+
+Executar os testes: `./mvnw test -Dtest=SelenideUserStory1Test,SelenideBattleshipTest`
+
+Na execução de 06/12/2026, os quatro testes Selenide passaram sem falhas. A aplicação Web pode apresentar comportamentos intermitentes.
+
+### Allure
+
+Gerar o relatório: `./mvnw allure:report`
+
+Visualizar o relatório: `./mvnw allure:serve`
+
+Uma cópia do relatório está disponível em `reports/allure-report/`.
+
+### Selenium IDE
+
+O ficheiro `TestSuite_122656.side` contém quatro cenários de aceitação. Foi criado programaticamente, não tendo sido gravado nem executado através da extensão Selenium IDE.
