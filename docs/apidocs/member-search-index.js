@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"iscteiul.ista.blackbattleship","c":"BattleshipGame","l":"BattleshipGame()","u":"%3Cinit%3E()"},{"p":"iscteiul.ista.blackbattleship","c":"BattleshipGame","l":"main(String[])","u":"main(java.lang.String[])"}];updateSearchResults();
