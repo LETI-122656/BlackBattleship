@@ -1,0 +1,32 @@
+name: CI - Automated Tests
+
+on:
+  push:
+    branches:
+      - main
+      - feature/final-documentation
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+
+      - name: Run automated Battleship test
+        run: ./mvnw test -Dtest=BattleshipGameTest -Dmaven.test.failure.ignore=false

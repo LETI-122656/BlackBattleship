@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -23,8 +23,8 @@ jobs:
           distribution: temurin
           java-version: '21'
 
-      - name: Build JAR with Maven
-        run: ./mvnw clean package -DskipTests
+      - name: Test and build JAR with Maven
+        run: ./mvnw clean package -Dtest=BattleshipGameTest -Dmaven.test.failure.ignore=false
 
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
