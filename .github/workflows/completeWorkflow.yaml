@@ -50,6 +50,7 @@ jobs:
             -Dsonar.organization=leti-122656
             -Dsonar.projectKey=LETI-122656_BlackBattleship
             -Dsonar.qualitygate.wait=true
+            -Dsonar.java.binaries=target/classes
 
   publish-docker:
     name: Publish Docker Image
